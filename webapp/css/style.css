@@ -1,0 +1,66 @@
+/* Enter your custom styles here *//* ===== General Page Styling ===== */
+#Page {
+  background-color: #fafafa;
+}
+/* ===== Main Heading Styling ===== */
+.mainHeading {
+  color: #e81313;         /* Dark blue shade */
+  font-size: 1.6rem;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 10px;
+
+}
+
+
+
+/* ===== Table Styling ===== */
+.sapMListTbl {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+/* Alternate row coloring */
+.sapMListTblRow:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.sapMListTblRow:nth-child(odd) {
+  background-color: #ffffff;
+}
+
+/* Highlight table headers */
+.sapMListTbl th {
+  background-color: #0a4d8c !important;
+  color: white !important;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* ===== Highlight the last row (Total) ===== */
+.sapMListTblRow:last-child {
+  background-color: #e0f0ff !important;
+  font-weight: bold;
+  border-top: 2px solid #0a4d8c;
+}
+
+/* ===== Approvals section ===== */
+#approvalsSection {
+  background-color: #f1f7fc;
+  border: 1px solid #cfe0f5;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+/* ===== Download button ===== */
+.sapMBtnInner {
+  font-weight: bold;
+  background-color: #0a4d8c;
+  color: white;
+}
+
+.sapMBtnInner:hover {
+  background-color: #083d70;
+}

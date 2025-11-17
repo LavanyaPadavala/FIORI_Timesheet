@@ -1,0 +1,119 @@
+{
+  "_version": "1.76.0",
+  "sap.app": {
+    "id": "antericinfo.timesheet.timesheet",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.19.5",
+      "toolsId": "e9674ebb-5743-486f-9a73-0aed3c6401c4"
+    },
+    "dataSources": {
+      "mainService": {
+        "uri": "/V2/(S(qc0v2yguqo0dabl2o3yl51qm))/OData/OData.svc/",
+        "type": "OData",
+        "settings": {
+          "annotations": [],
+          "localUri": "localService/mainService/metadata.xml",
+          "odataVersion": "2.0"
+        }
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.142.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "antericinfo.timesheet.timesheet.i18n.i18n"
+        }
+      },
+     
+
+      "": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {
+        "useBatch": false
+        }
+        
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "antericinfo.timesheet.timesheet.view",
+        "async": true,
+        "viewPath": "antericinfo.timesheet.timesheet.view"
+      },
+      "routes": [
+        {
+          "name": "RouteTimesheet",
+          "pattern": ":?query:",
+          "target": [
+            "TargetTimesheet"
+          ]
+        }
+      ],
+      "targets": {
+        "TargetTimesheet": {
+          "id": "Timesheet",
+          "name": "Timesheet"
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "antericinfo.timesheet.timesheet.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  }
+}

@@ -1,0 +1,224 @@
+<mvc:View
+  controllerName="antericinfo.timesheet.timesheet.controller.Timesheet"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:core="sap.ui.core">
+ 
+  <Page id="Page">
+
+
+  <customHeader>
+      <Toolbar id="Toolbar" style="Clear">
+        <HBox id="HBox" width="100%" justifyContent="Center" alignItems="Center">
+         <Title id="Title" text="MONTHLY SUMMARY - March 2023" level="H2" class="mainHeading" />
+
+        </HBox>
+      </Toolbar>
+    </customHeader>
+  
+    <content>
+    <VBox id="mainBox">
+   
+      <IconTabBar  id="idIconTabBar" select=".onTabSelect">
+        <items>
+          <IconTabFilter id="IconTabFilter1" text="Week1" key="Week1" icon="sap-icon://calendar">
+         
+            <Table id="idTable1" inset="false" items="{employeeModel>/Week1}">
+           
+              <headerToolbar>
+                <Toolbar id="Toolbar1">
+                   <Title id="Title1" text="Monthly Summary of Manhours - Week1" level="H2" textAlign="Center" />
+                   <ToolbarSpacer id="ToolbarSpacer" />
+                   
+                </Toolbar>
+              </headerToolbar>
+ 
+              <columns>
+                <Column id="Column"><Text id="Text" text="ID" /></Column>
+                <Column id="Column1"><Text id="Text1" text="Employee Name" /></Column>
+                <Column id="Column2"><Text id="Text2" text="Position Title" /></Column>
+                <Column id="Column3"><Text id="Text3" text="PAF Num" /></Column>
+                <Column id="Column4"><Text id="Text4" text="Day1" /></Column>
+                <Column id="Column5"><Text id="Text5" text="Day2" /></Column>
+                <Column id="Column6"><Text id="Text6" text="Day3" /></Column>
+                <Column id="Column7"><Text id="Text7" text="Day4" /></Column>
+                <Column id="Column8"><Text id="Text8" text="Day5" /></Column>
+                <Column id="Column9"><Text id="Text9" text="Total Manhours" /></Column>
+              </columns>
+ 
+              <items> <ColumnListItem id="ColumnListItem">
+                  <Text id="Text10" text="{employeeModel>ID}" />
+                  <Text id="Text11" text="{employeeModel>Employee Name}" />
+                  <Text id="Text12" text="{employeeModel>Position Title}" />
+                  <Text id="Text13" text="{employeeModel>PAF Num}" />
+                  <Text id="Text14" text="{employeeModel>hours/0}" />
+                  <Text id="Text15" text="{employeeModel>hours/1}" />
+                  <Text id="Text16" text="{employeeModel>hours/2}" />
+                  <Text id="Text17" text="{employeeModel>hours/3}" />
+                  <Text id="Text18" text="{employeeModel>hours/4}" />
+                  <Text id="Text19" text="{employeeModel>Total}" />
+                </ColumnListItem>
+
+                
+              </items>
+            </Table>
+          </IconTabFilter>
+          <IconTabFilter id="_IDGenIconTabFilter2" text="Week2" key="Week2" icon="sap-icon://calendar">
+            <Table id="idTable2" inset="false" items="{employeeModel>/Week2}">
+              <headerToolbar>
+                <Toolbar id="_IDGenToolbar2">
+                  <Title id="_IDGenTitle2" text="Monthly Summary of Manhours - Week2" level="H2" textAlign="Center" />
+                   <ToolbarSpacer id="_IDGenToolbarSpacer1" />
+                   
+                </Toolbar>
+              </headerToolbar>
+ 
+              <columns>
+                <Column id="Column101"><Text id="Text201" text="ID" /></Column>
+                <Column id="Column111"><Text id="Text211" text="Employee Name" /></Column>
+                <Column id="Column121"><Text id="Text221" text="Position Title" /></Column>
+                <Column id="Column131"><Text id="Text231" text="PAF Num" /></Column>
+                <Column id="Column141"><Text id="Text241" text="Day1" /></Column>
+                <Column id="Column151"><Text id="Text251" text="Day2" /></Column>
+                <Column id="Column161"><Text id="Text261" text="Day3" /></Column>
+                <Column id="Column171"><Text id="Text271" text="Day4" /></Column>
+                <Column id="Column181"><Text id="Text281" text="Day5" /></Column>
+                <Column id="Column191"><Text id="Text291" text="Total Manhours" /></Column>
+              </columns>
+ 
+              <items>
+                <ColumnListItem id="ColumnListItem11">
+                  <Text id="Text301" text="{employeeModel>ID}" />
+                  <Text id="Text311" text="{employeeModel>Employee Name}" />
+                  <Text id="Text321" text="{employeeModel>Position Title}" />
+                  <Text id="Text331" text="{employeeModel>PAF Num}" />
+                  <Text id="Text341" text="{employeeModel>hours/0}" />
+                  <Text id="Text351" text="{employeeModel>hours/1}" />
+                  <Text id="Text361" text="{employeeModel>hours/2}" />
+                  <Text id="Text371" text="{employeeModel>hours/3}" />
+                  <Text id="Text381" text="{employeeModel>hours/4}" />
+                  <Text id="Text391" text="{employeeModel>Total}" />
+                </ColumnListItem>
+              </items>
+            </Table>
+          </IconTabFilter>
+          <IconTabFilter id="_IDGenIconTabFilter3" text="Week3" key="Week3" icon="sap-icon://calendar">
+            <Table id="idTable3" inset="false" items="{employeeModel>/Week3}">
+              <headerToolbar>
+                <Toolbar id="_IDGenToolbar3">
+                  <Title id="_IDGenTitle3" text="Monthly Summary of Manhours - Week3" level="H2" textAlign="Center" />
+                   <ToolbarSpacer id="_IDGenToolbarSpacer3" />
+                   
+                </Toolbar>
+              </headerToolbar>
+ 
+              <columns>
+                <Column id="Column102"><Text id="Text202" text="ID" /></Column>
+                <Column id="Column112"><Text id="Text212" text="Employee Name" /></Column>
+                <Column id="Column122"><Text id="Text222" text="Position Title" /></Column>
+                <Column id="Column132"><Text id="Text232" text="PAF Num" /></Column>
+                <Column id="Column142"><Text id="Text242" text="Day1" /></Column>
+                <Column id="Column152"><Text id="Text252" text="Day2" /></Column>
+                <Column id="Column162"><Text id="Text262" text="DAY3" /></Column>
+                <Column id="Column172"><Text id="Text272" text="Day4" /></Column>
+                <Column id="Column182"><Text id="Text282" text="Day5" /></Column>
+                <Column id="Column192"><Text id="Text292" text="Total Manhours" /></Column>
+              </columns>
+ 
+              <items>
+                <ColumnListItem id="ColumnListItem1">
+                  <Text id="Text302" text="{employeeModel>ID}" />
+                  <Text id="Text312" text="{employeeModel>Employee Name}" />
+                  <Text id="Text322" text="{employeeModel>Position Title}" />
+                  <Text id="Text332" text="{employeeModel>PAF Num}" />
+                  <Text id="Text342" text="{employeeModel>hours/0}" />
+                  <Text id="Text352" text="{employeeModel>hours/1}" />
+                  <Text id="Text362" text="{employeeModel>hours/2}" />
+                  <Text id="Text372" text="{employeeModel>hours/3}" />
+                  <Text id="Text382" text="{employeeModel>hours/4}" />
+                  <Text id="Text392" text="{employeeModel>Total}" />
+                </ColumnListItem>
+              </items>
+            </Table>
+          </IconTabFilter>
+          <IconTabFilter id="_IDGenIconTabFilter4" text="Week4" key="Week4" icon="sap-icon://calendar">
+            <Table id="idTable4" inset="false" items="{employeeModel>/Week4}">
+              <headerToolbar>
+                <Toolbar id="_IDGenToolbar4">
+                  <Title id="_IDGenTitle4" text="Monthly Summary of Manhours - Week4" level="H2" textAlign="Center" />
+                   <ToolbarSpacer id="_IDGenToolbarSpacer4" />
+                   
+                </Toolbar>
+              </headerToolbar>
+ 
+              <columns>
+                <Column id="Column10"><Text id="Text20" text="ID" /></Column>
+                <Column id="Column11"><Text id="Text21" text="Employee Name" /></Column>
+                <Column id="Column12"><Text id="Text22" text="Position Title" /></Column>
+                <Column id="Column13"><Text id="Text23" text="PAF Num" /></Column>
+                <Column id="Column14"><Text id="Text24" text="Day1" /></Column>
+                <Column id="Column15"><Text id="Text25" text="Day2" /></Column>
+                <Column id="Column16"><Text id="Text26" text="Day3" /></Column>
+                <Column id="Column17"><Text id="Text27" text="Day4" /></Column>
+                <Column id="Column18"><Text id="Text28" text="Day5" /></Column>
+                <Column id="Column19"><Text id="Text29" text="Total Manhours" /></Column>
+              </columns>
+ 
+              <items>
+                <ColumnListItem id="ColumnListItem4">
+                  <Text id="Text30" text="{employeeModel>ID}" />
+                  <Text id="Text31" text="{employeeModel>Employee Name}" />
+                  <Text id="Text32" text="{employeeModel>Position Title}" />
+                  <Text id="Text33" text="{employeeModel>PAF Num}" />
+                  <Text id="Text34" text="{employeeModel>hours/0}" />
+                  <Text id="Text35" text="{employeeModel>hours/1}" />
+                  <Text id="Text36" text="{employeeModel>hours/2}" />
+                  <Text id="Text37" text="{employeeModel>hours/3}" />
+                  <Text id="Text38" text="{employeeModel>hours/4}" />
+                  <Text id="Text39" text="{employeeModel>Total}" />
+                </ColumnListItem>
+              </items>
+            </Table>
+          </IconTabFilter>
+        </items>
+      </IconTabBar>
+      <VBox id="approvalsSection" class="sapUiMediumMarginTop sapUiSmallMargin">
+                <Title id="Title3" text="Approvals" level="H3" class="sapUiSmallMarginBottom"/>
+                <HBox id="HBox1" justifyContent="SpaceBetween" class="sapUiSmallMarginTop sapUiMediumMarginBottom">
+                    
+                    <VBox id="VBox" class="sapUiSmallMarginEnd">
+                        <Text id="Text40" text="JASARA" />
+                        <HBox id="HBox2"
+                            justifyContent="SpaceBetween" class="sapUiSmallMarginTop">
+                        </HBox>
+                        <Text id="Text41" text="Name: Philip Tyrer"/>
+                        <Text id="Text42" text="Role: Project Director"/>
+                        <HBox id="HBox3">
+                            <Text id="Text43" text="Signature: "/>
+                           
+                        </HBox>
+                    </VBox>
+ 
+                    <VBox id="VBox1">
+                        <Text id="Text44" text="CLIENT" />
+                        <HBox id="HBox4"
+                            justifyContent="SpaceBetween" class="sapUiSmallMarginTop">
+                        </HBox>
+                        <Text id="Text45" text="Name: Mark Priestley"/>
+                        <Text id="Text46" text="Role: Development Director"/>
+                        <HBox id="HBox5">
+                            <Text id="Text47" text="Signature: "/>
+                        </HBox>
+                        <HBox id="567">
+                        <Button id="Button1" icon="sap-icon://download" text="Download" press=".onDownload" />
+                        <Button id="Button2" icon="sap-icon://download" text="PDF Download" press=".onPress" />
+                        </HBox>
+                    </VBox>
+                </HBox>
+            </VBox>
+          </VBox>
+    </content>
+ 
+   
+  </Page>
+</mvc:View>
